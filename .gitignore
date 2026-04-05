@@ -1,0 +1,23 @@
+# Build
+app/build/
+build/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Gradle
+gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Logs
+*.log
+
+# APK
+*.apk
+
+# OS
+.DS_Store
+Thumbs.db
